@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kuiz sokongan dan pergerakan</title>
+<meta name="claude:search" content="Kuiz interaktif dwibahasa (Bahasa Melayu dan Inggeris) tentang sokongan dan pergerakan dalam manusia dan haiwan. Pelajar menjawab tujuh soalan objektif aneka pilihan dengan rajah, menerima maklum balas serta penerangan serta-merta, kemudian melihat markah dan mengulang soalan yang salah. Support and movement in humans and animals MCQ quiz, BioDrills Bab 14.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9d6,#2b1030);--ink:light-dark(#2d0f3a,#ffeaf0);--card:light-dark(#fff,#3d1a44);--deep:light-dark(#4a1a5e,#1c0821);--soft:light-dark(#5f4169,#dcb9d2);--line:light-dark(#cda6c4,#7b5183);--pick:light-dark(#4a1a5e,#ffc9d6);--onpick:light-dark(#fff,#2b1030);--ok:light-dark(#00704a,#5fe0a8);--okbg:light-dark(#d5f5e5,#12432f);--no:light-dark(#b3132f,#ff9aa8);--nobg:light-dark(#ffe1e3,#5a1526)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--deep);color:#fff}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+h1,h2,b.l,.big{font-family:Grandstander,"Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:32px;margin:0;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{width:44px;height:44px;border-radius:50%;border:2px solid #b48bc2;background:none;color:#fff;font:700 16px "Atkinson Hyperlegible",sans-serif;cursor:pointer;padding:0}
+nav button.ok{background:#5fe0a8;border-color:#5fe0a8;color:#0c2b1e}
+nav button.no{background:#ff9aa8;border-color:#ff9aa8;color:#3d0712}
+nav button[aria-current]{outline:3px solid #fff;outline-offset:-7px}
+nav button.ok[aria-current],nav button.no[aria-current]{outline-color:#2d0f3a}
+main{padding-block:28px 48px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:0;text-wrap:balance}
+h2:focus{outline:0}
+i{color:var(--soft)}
+.en{margin:6px 0 0;font-style:italic;color:var(--soft)}
+.st{margin:0 0 14px}.st p{margin:0;max-width:68ch}
+.fig{background:#fff;color:#2d0f3a;border-radius:18px;padding:16px;margin:0;display:grid;place-items:center;align-content:center}
+.fig img{width:100%;max-width:520px;height:auto;display:block}
+.cols{display:grid;gap:20px;margin-top:20px}
+.cols.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.ops{display:grid;gap:10px;align-content:start}
+.ops.pic{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.op{display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:64px;padding:10px 14px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;font:inherit;line-height:1.35;cursor:pointer}
+.op span{flex:1}.op i{display:block}
+.op b.l{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pick);color:var(--onpick);font-size:20px;padding-top:3px}
+.op img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;padding:8px;display:block}
+.op em{display:block;font-style:normal;font-weight:700}
+@media(hover:hover){.op:not(:disabled):hover{border-color:var(--pick)}}
+.op:disabled{cursor:default;opacity:1}
+.op.ok{border-color:var(--ok);background:var(--okbg)}.op.ok em{color:var(--ok)}
+.op.no{border-color:var(--no);background:var(--nobg)}.op.no em{color:var(--no)}
+button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+header button:focus-visible{outline-color:#fff}
+.box{border:2px solid var(--ink);padding:12px 14px;border-radius:6px}
+#fb{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--okbg)}#fb.no{background:var(--nobg)}
+#fb p{margin:4px 0 0;max-width:70ch}#fb strong{font-size:19px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--pick);background:none;color:var(--ink);font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.btn.p{background:var(--pick);color:var(--onpick)}
+.fig table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35;text-align:center}.fig th,.fig td{border:1px solid #2d0f3a;padding:6px 4px}.fig th:empty{border:0}.fig table i{display:block;color:#5f4169;font-weight:400}@media(max-width:480px){.fig:has(table){padding:10px 8px}.fig table{font-size:13px}}
+.ops.wide .op img{height:auto}sub{line-height:0}@media(max-width:480px){.ops.wide .op{flex-direction:column;align-items:stretch;gap:8px;padding:10px}.ops.wide .op img{padding:4px}}
+.st p:not(.en) i,#fb i{color:inherit}.st a{color:inherit}
+.fig{gap:14px}.fig .sm{max-width:280px}sup{line-height:0}
+.op em.sp{display:inline;font-style:italic;font-weight:400;color:inherit}
+.big{font-size:clamp(84px,18vw,150px);font-weight:800;margin:0}
+.rev{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rev button{height:100%}
+@media(max-width:480px){.op img{height:140px}.ops.pic{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.pic .op{flex-direction:column;align-items:stretch;padding:10px}.ops.pic .op b.l{align-self:start}}
+</style></head><body>
+<header><div class="w"><h1>Kuiz sokongan dan pergerakan</h1><nav id="nav" aria-label="Soalan"></nav></div></header>
+<main class="w">
+<section id="quiz"><div id="q"></div><div id="fb" role="status" hidden></div>
+<div class="act"><button class="btn" id="prev">Sebelum</button><button class="btn p" id="next">Seterusnya</button></div></section>
+<section id="res" hidden></section>
+</main>
+<script>
+{
+const Q=[
+{s:'Rajah 9 menunjukkan sebahagian daripada sistem rangka manusia.',se:'Diagram 9 shows a part of the human skeletal system.',q:'Apakah tulang yang berlabel S?',e:'What is the bone labelled S?',img:'q1',alt:'Rangka bahagian atas badan manusia dari hadapan. S menunjuk ke tulang mendatar di bahagian atas dada berhampiran bahu',o:[['Sternum','Sternum'],['Klavikel','Clavicle'],['Humerus','Humerus'],['Skapula','Scapula']],k:1,
+ x:'S ialah klavikel (tulang selangka), yang menghubungkan sternum dengan skapula di bahu. Sternum terletak di tengah dada, humerus ialah tulang lengan atas, dan skapula ialah tulang belikat di bahagian belakang.'},
+{s:'Rajah 15 menunjukkan satu jenis vertebra.',se:'Diagram 15 shows a type of vertebra.',q:'Apakah sebab X mempunyai saiz yang lebih besar berbanding dengan vertebra lain?',e:'What is the reason for X to have a bigger size than other vertebrae?',img:'q2',sm:1,alt:'Vertebra dilihat dari atas. X menunjuk ke bahagian bulat yang besar',o:[['Sebagai penyerap hentakan','As a shock absorber'],['Sebagai struktur yang memberi keanjalan','As a structure to give elasticity'],['Sebagai pelekatan tulang-tulang','As attachment of bones'],['Sebagai sokongan berat badan','As a support of the weight of the body']],k:3,
+ x:'X ialah sentrum. Sentrum vertebra lumbar besar dan tebal untuk menyokong berat badan bahagian atas. Hentakan pula diserap oleh cakera rawan di antara vertebra.'},
+{q:'Antara yang berikut, yang manakah fungsi sistem rangka manusia?',e:'Which of the following are the functions of the human skeletal system?',box:['I. Melindungi organ-organ dalaman badan<br>II. Menyimpan garam mineral seperti kalsium dan fosforus<br>III. Membenarkan pergerakan dalam satu arah sahaja<br>IV. Sumsum tulang menghasilkan sel saraf','I. Protects the internal organs of the body<br>II. Stores mineral salts such as calcium and phosphorus<br>III. Allows movement in one direction only<br>IV. Bone marrow produces nerve cells'],o:[['I dan II','I and II'],['I dan III','I and III'],['II dan IV','II and IV'],['III dan IV','III and IV']],k:0,
+ x:'Sistem rangka melindungi organ dalaman (I) dan menyimpan garam mineral seperti kalsium dan fosforus (II). Rangka membolehkan pergerakan dalam pelbagai arah, dan sumsum tulang menghasilkan sel darah, bukan sel saraf.'},
+{s:'Rajah 17 menunjukkan sebahagian lengan manusia.',se:'Diagram 17 shows a part of the human arm.',q:'Apakah S?',e:'What is S?',img:'q4',alt:'Sendi siku dengan tulang lengan dan otot. S menunjuk ke tisu berjalur di sendi yang menyambungkan tulang dengan tulang',o:[['Membran sinovia','Synovial membrane'],['Tendon','Tendon'],['Ligamen','Ligament'],['Rawan','Cartilage']],k:2,
+ x:'S ialah ligamen, iaitu tisu penghubung yang kuat dan kenyal yang menyambungkan tulang dengan tulang di sendi. Tendon pula menyambungkan otot dengan tulang, dan rawan melapisi hujung tulang untuk mengurangkan geseran.'},
+{s:'Rajah 8 menunjukkan keratan rentas bahagian toraks seekor burung.',se:'Diagram 8 shows the cross section of the thorax of a bird.',q:'Apakah yang berlaku kepada burung tersebut jika otot Q cedera?',e:'What happens to the bird if muscle Q is injured?',img:'q5',alt:'Keratan rentas toraks burung dengan dua lapisan otot dada. Otot Q ialah lapisan otot di sebelah dalam',o:[['Ia tidak dapat bergerak ke hadapan','It will not be able to move forward'],['Ia tidak dapat menggerakkan sayapnya ke atas dan ke hadapan','It will not be able to move its wings upwards and forward'],['Ia tidak dapat menggerakkan sayapnya ke bawah dan ke belakang','It will not be able to move its wings downwards and backwards']],k:1,
+ x:'Q ialah otot pektoralis minor, iaitu otot dada di sebelah dalam. Pengecutannya menarik sayap ke atas. Otot pektoralis major di sebelah luar pula menarik sayap ke bawah.'},
+{s:'Rajah 13 menunjukkan jenis kasut yang dipakai oleh Cik L.',se:'Diagram 13 shows a type of shoe worn by Ms. L.',q:'Manakah antara berikut kesan penggunaan kasut tersebut kepada Cik L?',e:'Which of the following is the effect of wearing the shoe on Ms. L?',img:'q6',sm:1,alt:'Kasut bertumit tinggi',o:[['Berat badan diagihkan sekata ke seluruh tapak kaki','Body weight is evenly distributed to the whole sole'],['Saraf tunjang dan vertebra berada pada kedudukan yang normal','Spine and vertebrae are at the normal position'],['Otot peha memendek kerana otot telah mengecut dan mengikut sudut kasut bertumit tinggi','Thigh muscles shorten because the muscles have contracted and adjusted to the angle of the high-heeled shoe'],['Rasa sakit belakang kerana tekanan bahagian atas badan tertumpu pada bahagian bawah badan','Feels back pain because upper body pressure falls on the lower back']],k:2,
+ x:'Kasut bertumit tinggi mengangkat tumit, jadi otot kaki mengecut, memendek dan menyesuaikan diri dengan sudut kasut. Berat badan tertumpu pada bahagian hadapan tapak kaki, dan kedudukan tulang belakang berubah daripada normal.'},
+{s:'Seorang lelaki berusia 60 tahun merupakan bekas jurulatih ragbi. Dia mengalami sakit pada sendi lutut walaupun dia tidak pernah mengalami kecederaan pada bahagian itu. Kesakitan semakin bertambah dari masa ke semasa menyebabkan lelaki itu mendapatkan suntikan serta menjalani terapi fizikal untuk kesakitan dan bengkak yang dialami, namun tidak berkesan.',se:'A 60-year-old man is a former rugby coach. He had pain in the knee joint even though he had never had an injury to that part. The pain increased over time, causing the man to obtain jabs and undergo physical therapy for the pain and swelling experienced, but nothing seems to work.',q:'Berdasarkan pemahaman anda, apakah masalah yang mungkin dihadapi oleh lelaki ini?',e:'Based on your understanding, what problem might this man be facing?',o:[['Osteoartritis','Osteoarthritis'],['Osteoporosis','Osteoporosis'],['Osteomalasia','Osteomalacia']],k:0,
+ x:'Osteoartritis berlaku apabila rawan di sendi haus akibat penuaan dan penggunaan sendi yang kerap, jadi sendi menjadi sakit dan bengkak. Osteoporosis ialah keadaan tulang menjadi rapuh dan berliang, dan osteomalasia ialah tulang menjadi lembut akibat kekurangan vitamin D, kalsium atau fosforus.'}];
+const L='ABCD',$=i=>document.getElementById(i),KEY='kuiz-sokongan-1';
+let s={a:Array(Q.length).fill(null),i:0,r:false};
+const good=d=>d&&Array.isArray(d.a)&&d.a.length===Q.length&&Q[d.i];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
+const left=()=>s.a.findIndex(v=>v===null);
+function draw(focus){
+ const done=left()<0;
+ $('nav').innerHTML=Q.map((q,n)=>{const v=s.a[n],c=v===null?'':v===q.k?'ok':'no';return `<button class="${c}" data-n="${n}" aria-label="Soalan ${n+1}${c?c==='ok'?', betul':', salah':''}"${!s.r&&n===s.i?' aria-current="true"':''}>${n+1}</button>`}).join('');
+ $('quiz').hidden=s.r;$('res').hidden=!s.r;
+ if(s.r)result();else{
+ const q=Q[s.i],v=s.a[s.i],tb=q.tab?`<table>${q.tab.map((r,i)=>`<tr>${r.map((c,j)=>{const g=i&&j?'td':'th',h=Array.isArray(c)?`${c[0]}<i lang="en">${c[1]}</i>`:c;return `<${g}>${h}</${g}>`}).join('')}</tr>`).join('')}</table>`:'',fig=q.img||tb?`<div class="fig">${q.img?`<img src="img/${q.img}.png" alt="${q.alt}"${q.sm?' class="sm"':''}>`:''}${tb}</div>`:'';
+ const ops=q.o.map((o,n)=>{const c=v===null?'':n===q.k?'ok':n===v?'no':'';
+  return `<button class="op ${c}" data-o="${n}"${v===null?'':' disabled'}><b class="l">${L[n]}</b><span>${q.pic?`<img src="img/${o}.png" alt="Rajah ${L[n]}">`:`${o[0]}<i lang="en">${o[1]}</i>`}${c?`<em>${c==='ok'?'Jawapan betul':'Pilihan anda'}</em>`:''}</span></button>`}).join('');
+ $('q').innerHTML=(q.s?`<div class="st"><p>${q.s}</p><p class="en" lang="en">${q.se}</p></div>`:'')+(q.box?`<div class="st box"><p>${q.box[0]}</p><p class="en" lang="en">${q.box[1]}</p></div>`:'')+`<h2 tabindex="-1">${s.i+1}. ${q.q}</h2><p class="en" lang="en">${q.e}</p><div class="cols ${fig?'two':''}">${fig}<div class="ops ${q.wide?'wide':q.pic?'pic':''}">${ops}</div></div>`;
+ const f=$('fb');f.hidden=v===null;f.className=v===q.k?'':'no';
+ f.innerHTML=v===null?'':`<strong>${v===q.k?'Betul!':`Belum tepat. Jawapannya ${L[q.k]}.`}</strong><p>${q.x}</p>`;
+ $('prev').hidden=s.i===0;
+ $('next').textContent=done?(s.i===Q.length-1||v!==null&&!s.seen?'Lihat markah':'Seterusnya'):v===null?'Langkau':'Seterusnya';
+ }
+ if(focus){scrollTo(0,0);(s.r?$('res'):$('q')).querySelector('h2').focus({preventScroll:true})}
+ save();
+}
+function result(){
+ const n=s.a.filter((v,i)=>v===Q[i].k).length,p=Math.round(n/Q.length*100);
+ $('res').innerHTML=`<p class="big">${n}/${Q.length}</p><h2 tabindex="-1">${n===Q.length?'Semua betul. Syabas!':p>=75?'Bagus! Sedikit lagi untuk markah penuh.':p>=50?'Separuh jalan. Ulang soalan yang salah.':'Baca semula penerangan, kemudian cuba lagi.'}</h2><p>Markah anda ${p}%.</p><div class="act">${n<Q.length?'<button class="btn p" id="wrong">Ulang soalan yang salah</button>':''}<button class="btn" id="again">Mula semula</button></div><ul class="rev">${Q.map((q,i)=>{const ok=s.a[i]===q.k;return `<li><button class="op ${ok?'ok':'no'}" data-n="${i}"><b class="l">${i+1}</b><span>${q.q}<em>${ok?`Betul: ${L[q.k]}`:`Anda pilih ${L[s.a[i]]}, jawapan ${L[q.k]}`}</em></span></button></li>`}).join('')}</ul>`;
+}
+function pick(n){if(s.r||s.a[s.i]!==null||!Q[s.i].o[n])return;s.a[s.i]=n;if(left()<0)s.seen=false;draw();$('next').focus({preventScroll:true});$('fb').scrollIntoView({block:'nearest'})}
+function go(n){s.i=n;s.r=false;draw(true)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o)pick(+b.dataset.o);
+ else if(b.dataset.n)go(+b.dataset.n);
+ else if(b.id==='prev')go(s.i-1);
+ else if(b.id==='next'){
+  if(left()<0){if(!s.seen||s.i===Q.length-1){s.seen=true;s.r=true;draw(true)}else go(s.i+1)}
+  else{let n=s.i;do n=(n+1)%Q.length;while(s.a[n]!==null);go(n)}
+ }
+ else if(b.id==='wrong'){s.a=s.a.map((v,i)=>v===Q[i].k?v:null);go(left())}
+ else if(b.id==='again'){s.a=s.a.map(()=>null);go(0)}
+});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.key.length!==1)return;const n=L.indexOf(e.key.toUpperCase());if(n>=0)pick(n)});
+const start=d=>{if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch{d=null}}if(good(d))s=d;if(s.r&&left()>=0)s.r=false;draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
